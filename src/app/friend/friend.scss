@@ -1,0 +1,51 @@
+.app-cmp-mainF{
+  display: flex;
+  flex-direction: column;
+  justify-items: center;
+  align-items: center;
+  gap: 1em;
+}
+.app-cmp-componentFriend{
+  width: 100%;
+  max-width: 800px;
+  &>h1{
+    font-size: 22px;
+    font-weight: bold;
+  }
+}
+.app-cmp-tableF{
+  width: 100%;
+  border-collapse: collapse;
+  &>thead{
+    &>tr{
+      &>th{
+       text-align: center;
+      }
+    }
+  }
+  &>tbody{
+    &>tr{
+      &>th{
+        padding: .25em;
+        border: 1px solid blue;
+        background-color: lightgray;
+      }
+      &>td{
+        border: 1px solid blue;
+        padding: .75em;
+        &>a{
+          text-decoration: none;
+          color: blue;
+          font-weight: bold;
+          border: 1px solid blue;
+          border-radius: 2em;
+          padding: .5em;
+          &:hover{
+            background-color: lightgray;
+          }
+        }
+      }
+    }
+  }
+}
+

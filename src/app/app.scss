@@ -1,0 +1,58 @@
+.app-cmp-divMain {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1em;
+}
+.app-cmp-divMain > svg {
+  display: flex;
+  justify-items: center;
+  align-items: center;
+  width: 100%;
+  max-width: 300px;
+  height: 100%;
+}
+
+.app-cmp-navMain {
+  display: flex;
+  flex-direction: row;
+  padding: 1rem;
+  justify-content: center;
+  align-items: center;
+  gap: 1em;
+}
+.app-cmp-navMain > a {
+  font-weight: bold;
+  color: blue;
+  text-decoration: none;
+  border: 1px solid blue;
+  border-radius: 4px;
+  width: 100%;
+  max-width: 125px;
+  padding: 0.5em;
+  text-align: center;
+  align-items: center;
+  &:hover {
+    background-color: darkblue;
+    color: white;
+  }
+  &.-st-active {
+    background-color: darkblue;
+    color: white;
+  }
+}
+.app-cmp-navMain > span {
+  font-weight: bold;
+  margin-left: 5em;
+}
+.app-cmp-selectMain {
+  padding: 0.45em;
+  width: 100%;
+  max-width: 100px;
+  text-align: center;
+  background-color: var(--app-surface-color);
+  color: var(--app-on-surface-color);
+  border: 1px solid var(--app-on-surface-color);
+  border-radius: 4px;
+}
+
